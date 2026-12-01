@@ -1,57 +1,56 @@
-/* MC2SEO tool pages — the light look that matches the homepage.
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap');
+/* MC2SEO tool pages — forest and cream, matching the homepage.
    Loaded last on every tool page, after the page's own <style> (and sotu.css on the
    synced LLM/B2B tools), so it sets the shared structure: type, inputs, buttons, cards.
    Colours come from each page's own variables, remapped to this palette. */
-:root{--paper:#ffffff;--card:#f8fafc;--card2:#f1f5f9;--ink:#0f172a;--muted:#64748b;--line:#e5e7eb;
-      --you:#4f5bd5;--ok:#15803d;--warn:#a15c07;--bad:#b42318;--gold:#0f172a;
-      --mc-line2:#d7dbe2;--mc-ink2:#334155;--mc-warm:#ff8a4c;--mc-soft:#eef0ff;
-      --mc-display:'Plus Jakarta Sans',Inter,system-ui,sans-serif;
+:root{--paper:#FBF8F1;--card:#F5EFE0;--card2:#EFE7D3;--ink:#13302A;--muted:#5C6E68;--line:#DDD3BC;
+      --you:#13302A;--ok:#2C6B4F;--warn:#9A5B12;--bad:#B8442C;--gold:#13302A;
+      --mc-line2:#CFC4A9;--mc-ink2:#2C514A;--mc-warm:#B8442C;--mc-soft:#E6EEE9;
+      --mc-display:'Fraunces',Georgia,serif;
       --mc-body:Inter,system-ui,-apple-system,sans-serif;
       --mc-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
-::selection{background:#4f5bd5;color:#fff}
-body{font-family:var(--mc-body);background:#fff;color:#0f172a;-webkit-font-smoothing:antialiased}
+::selection{background:#13302A;color:#F1E9D8}
+body{font-family:var(--mc-body);background:#FBF8F1;color:#13302A;-webkit-font-smoothing:antialiased}
 input,select,textarea,button{font-family:var(--mc-body)}
 pre,code,kbd,samp{font-family:var(--mc-mono)}
 
-h1{font-family:var(--mc-display);font-weight:700;letter-spacing:-.03em;line-height:1.1;color:#0f172a;text-transform:none}
-h2,h3{font-family:var(--mc-display);font-weight:600;letter-spacing:-.015em;color:#0f172a}
+h1{font-family:var(--mc-display);font-weight:500;letter-spacing:-.02em;line-height:1.1;color:#13302A;text-transform:none}
+h2,h3{font-family:var(--mc-display);font-weight:500;letter-spacing:-.01em;color:#13302A}
 .eyebrow{display:block;font-family:var(--mc-mono);font-weight:400;font-size:11.5px;letter-spacing:.12em;
    text-transform:uppercase;color:var(--mc-warm);background:none;border:0;padding:0}
-.eyebrow:not(.restag)::before{content:'[ ';color:#94a3b8}
-.eyebrow:not(.restag)::after{content:' ]';color:#94a3b8}
 .eyebrow.restag{font-size:12px;color:var(--muted)}
 .lede{color:var(--mc-ink2);font-weight:400;border:0;padding-left:0}
 .after,.foot,.hint,.meta,.sdesc,.empty{color:var(--muted)}
 label{color:var(--mc-ink2);font-weight:500}
 a{text-underline-offset:3px}
 
-input,select,textarea{border:1px solid var(--mc-line2);border-radius:8px;background:#fff;color:#0f172a}
-input[type=checkbox],input[type=radio]{accent-color:#4f5bd5}
-input::placeholder,textarea::placeholder{color:#94a3b8}
-input:focus,select:focus,textarea:focus{outline:none;border-color:#4f5bd5;box-shadow:0 0 0 3px var(--mc-soft)}
+input,select,textarea{border:1px solid var(--mc-line2);border-radius:2px;background:#FBF8F1;color:#13302A}
+input[type=checkbox],input[type=radio]{accent-color:#13302A}
+input::placeholder,textarea::placeholder{color:#9DB7AE}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#13302A;box-shadow:0 0 0 3px var(--mc-soft)}
 
-.submit,.btn{background:#0f172a;color:#fff;border:0;border-radius:6px;box-shadow:none;
+.submit,.btn{background:#13302A;color:#F1E9D8;border:0;border-radius:2px;box-shadow:none;
    font-family:var(--mc-mono);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.08em;
    transition:background .2s ease,transform .2s ease}
-.submit:hover,.btn:hover{background:#1e293b;color:#fff;transform:translateY(-1px)}
+.submit:hover,.btn:hover{background:#B8442C;color:#FBF8F1;transform:none}
 .submit[disabled]{opacity:.45;transform:none}
-.backbtn{color:#4f5bd5;font-family:var(--mc-mono);font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:.06em}
-.backbtn:hover{color:#3a45b8}
+.backbtn{color:#B8442C;font-family:var(--mc-mono);font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:.06em}
+.backbtn:hover{color:#13302A}
 
-.card,.summary,.stat,.qcard,.placecard,.sitecard,.wcard,.gate,.item.card{border-radius:12px;box-shadow:none}
-.findrow{border-radius:10px}
-.err{border-radius:8px;border-color:#f3c2bd;background:#fdecea;color:var(--bad)}
+.card,.summary,.stat,.qcard,.placecard,.sitecard,.wcard,.gate,.item.card{border-radius:2px;box-shadow:none}
+.findrow{border-radius:2px}
+.err{border-radius:2px;border-color:#E5B6A8;background:#F8E6DE;color:var(--bad)}
 .sharebtn{font-family:var(--mc-mono);font-size:11.5px;font-weight:400;border:1px solid var(--mc-line2);
-   background:#fff;color:#0f172a;border-radius:999px;text-transform:none;letter-spacing:0}
-.sharebtn:hover{border-color:#4f5bd5;color:#4f5bd5;background:#fff}
+   background:#FBF8F1;color:#13302A;border-radius:2px;text-transform:none;letter-spacing:0}
+.sharebtn:hover{border-color:#B8442C;color:#B8442C;background:#FBF8F1}
 .sharebtn.copied{border-color:var(--ok);color:var(--ok)}
 .pill,.chip,.typechip{font-family:var(--mc-body)}
 
 .sidenav{border-top:1px solid var(--line)}
 .sidenav-link{color:var(--muted);font-weight:400}
-.sidenav-link:hover{color:#0f172a}
-.sidenav-link.accent{color:#4f5bd5;font-weight:500}
-.sidenav-link.accent:hover{color:#3a45b8}
+.sidenav-link:hover{color:#13302A}
+.sidenav-link.accent{color:#B8442C;font-weight:500}
+.sidenav-link.accent:hover{color:#13302A}
 
 /* sizes: the pages were tuned for small mono text; Inter reads better a touch larger */
 .lede{font-size:16px;line-height:1.65}
@@ -64,29 +63,36 @@ label{text-transform:none;letter-spacing:0}
 .h2b{text-transform:none;font-weight:600;letter-spacing:-.015em}
 .banner2 b{text-transform:none}
 .btn2{font-family:var(--mc-mono);font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
-   border:1px solid var(--mc-line2);border-radius:6px;background:#fff;color:#0f172a;box-shadow:none}
-.btn2:hover{border-color:#0f172a;transform:none}
-.btn2.solid{background:#0f172a;color:#fff;border-color:#0f172a}
-.btn2.solid:hover{background:#1e293b;transform:none}
-.btn2.navb:hover,.btn2.blue{background:#4f5bd5;border-color:#4f5bd5;color:#fff}
+   border:1px solid var(--mc-line2);border-radius:2px;background:#FBF8F1;color:#13302A;box-shadow:none}
+.btn2:hover{border-color:#13302A;transform:none}
+.btn2.solid{background:#13302A;color:#F1E9D8;border-color:#13302A}
+.btn2.solid:hover{background:#2C514A;transform:none}
+.btn2.navb:hover,.btn2.blue{background:#13302A;border-color:#13302A;color:#F1E9D8}
 .seg button,.mtabs button,.pill2{font-family:var(--mc-body);font-weight:500;text-transform:none;letter-spacing:0}
 .tbl th{font-family:var(--mc-mono);font-weight:400;font-size:11px;letter-spacing:.08em}
-.sc,.mcard{border-radius:12px}
+.sc,.mcard{border-radius:2px}
 h2,h3,h4,h3.h{text-transform:none}
 h3.h{font-weight:600;letter-spacing:-.015em}
 .field label,label.fl,.fl{text-transform:none;letter-spacing:0;font-family:var(--mc-body);font-weight:500}
 th,.tbl th{font-family:var(--mc-mono);font-weight:400;font-size:11px;letter-spacing:.08em}
 
 /* "Want us to fix this?" box under every tool result (assets/mc2-fixit.js) */
-.mc2-fixit{margin:28px 0 8px;padding:24px 26px;border-radius:14px;color:#fff;display:flex;gap:20px;align-items:center;
+.mc2-fixit{margin:28px 0 8px;padding:24px 26px;border-radius:2px;color:#F1E9D8;display:flex;gap:20px;align-items:center;
    justify-content:space-between;flex-wrap:wrap;text-align:left;
-   background:radial-gradient(50% 90% at 92% 10%,#ff9a5c 0%,transparent 60%),linear-gradient(120deg,#2d33a0 0%,#5a4fe0 55%,#ff7a45 125%)}
+   background:#13302A}
 .mc2-fixit-text{flex:1 1 320px;min-width:0}
-.mc2-fixit .mc2-fixit-k{margin:0 0 6px;font-family:var(--mc-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85)}
-.mc2-fixit .mc2-fixit-h{margin:0;font-family:var(--mc-display);font-weight:700;font-size:21px;letter-spacing:-.02em;line-height:1.25;color:#fff}
-.mc2-fixit .mc2-fixit-p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:rgba(255,255,255,.92)}
-.mc2-fixit-btn{flex:none;display:inline-block;background:#fff;color:#0f172a !important;text-decoration:none !important;border-radius:6px;
+.mc2-fixit .mc2-fixit-k{margin:0 0 6px;font-family:var(--mc-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9DB7AE}
+.mc2-fixit .mc2-fixit-h{margin:0;font-family:var(--mc-display);font-weight:500;font-size:22px;letter-spacing:-.01em;line-height:1.25;color:#F1E9D8}
+.mc2-fixit .mc2-fixit-p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:#DDE5DF}
+.mc2-fixit-btn{flex:none;display:inline-block;background:#F0745A;color:#13302A !important;text-decoration:none !important;border-radius:2px;
    padding:13px 18px;font-family:var(--mc-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .mc2-fixit-btn:hover{background:#eef0ff}
 @media (max-width:560px){.mc2-fixit{padding:20px 18px}.mc2-fixit-btn{width:100%;text-align:center}}
 @media print{.mc2-fixit{display:none}}
+
+/* flat, square, cream: the pages' own rounded pills and tabs */
+.mode,.modes button,.tab,.seg button,.mtabs button,.pill2,.chip,.pill,.typechip,.badge,.tag{border-radius:2px !important;box-shadow:none}
+.mode[aria-pressed=true],.seg button.on,.seg button.active,.mtabs button.on,.mtabs button.active,.pill2.on{background:#13302A !important;border-color:#13302A !important;color:#F1E9D8 !important}
+.submit{font-size:13px;padding:16px 18px}
+input,select,textarea{background:#FBF8F1}
+.summary,.card,.stat,.qcard,.sitecard,.wcard,.sc,.mcard{background:#F5EFE0;border-color:var(--line)}
